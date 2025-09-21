@@ -1,0 +1,1 @@
+Copy files created here by envsetup.py into inputs directory manually for other scripts to work on an env

@@ -1,0 +1,11 @@
+{
+	"brand": "mcom",
+	"siteRelease": "18X",
+	"SVIP_URL": "http://172.21.85.20:85",
+	"CATALOGVIP_URL": "http://172.21.82.220:80",
+	"WWW_URL": "https://www.mcom-071.tbe.zeus.fds.com",
+	"ASSETS_URL": "https://assets.mcom-071.tbe.zeus.fds.com",
+	"ASSETS_CL_URL":"https://assets.mcom-071.tbe.zeus.fdsassets.com",
+	"IMAGES_URL":"https://images.mcom-071.tbe.zeus.fds.com",
+	"IMAGES_CL_URL":"https://images.mcom-071.tbe.zeus.fdsassets.com"
+}
